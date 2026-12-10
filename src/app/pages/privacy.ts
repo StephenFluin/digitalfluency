@@ -51,8 +51,7 @@ import { COMPANY } from '../company';
       <h2>Your Choices</h2>
       <p>
         You may access, update, or request deletion of your account information at any time by
-        contacting us at <a [href]="'mailto:' + company.email">{{ company.email }}</a
-        >.
+        contacting us at <a [href]="'mailto:' + company.email">{{ company.email }}</a>.
       </p>
 
       <h2>Changes</h2>

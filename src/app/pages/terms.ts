@@ -61,8 +61,7 @@ import { COMPANY } from '../company';
       <h2>Changes and Contact</h2>
       <p>
         We may update these terms from time to time. Questions can be sent to
-        <a [href]="'mailto:' + company.email">{{ company.email }}</a
-        >.
+        <a [href]="'mailto:' + company.email">{{ company.email }}</a>.
       </p>
     </div>
   `,
